@@ -1,0 +1,28 @@
+# CapyTown - Rangos HSV calibrados para RC-2
+lane_detector:
+  ros__parameters:
+    camera_topic: /image_raw
+    ipm_config_path: /root/ros2_ws/src/capytown_esan/config/ipm_config_calibrado.json
+
+    # Blanco - borde derecho del carril
+    white_h_min: 0
+    white_h_max: 180
+    white_s_min: 0
+    white_s_max: 60
+    white_v_min: 195
+    white_v_max: 255
+
+    # Amarillo - borde izquierdo del carril
+    yellow_h_min: 15
+    yellow_h_max: 45
+    yellow_s_min: 70
+    yellow_s_max: 255
+    yellow_v_min: 110
+    yellow_v_max: 255
+
+    # Geometria / IPM
+    lane_width_m: 0.21
+    px_per_meter: 600.0
+    look_ahead_row: 0.78
+    min_pixels: 70
+    publish_debug: true
